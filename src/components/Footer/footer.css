@@ -1,0 +1,227 @@
+.section-footer {
+  background-color: black;
+  color: white;
+  width: 100%;
+  padding: 5rem 0;
+  display: flex;
+  flex-direction: row;
+  bottom: 0;
+
+  .grid {
+    display: grid;
+    gap: 10rem;
+  }
+  .grid-two-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .container {
+    .footer-logo {
+      & a {
+        font-size: clamp(3rem, 5vw, 6rem);
+        color: white;
+      }
+      & .social-icons {
+        margin-top: 2.6rem;
+        & span {
+          font-size: clamp(2rem, 4vw, 2.8rem);
+          cursor: pointer;
+          margin-left: 2rem;
+        }
+        & span:first-child {
+          margin-left: 0;
+        }
+      }
+    }
+    .footer-content {
+      display: flex;
+      flex-direction: row;
+      width: 100%;
+
+      .grid-four-cols {
+        /* grid-template-columns: repeat(4, 1fr); */
+
+        & .div1 {
+          & h3 {
+            text-align: center;
+            font-size: clamp(2rem, 3vw, 2.6rem);
+            margin-bottom: 5rem;
+          }
+          & ul {
+            & li {
+              text-align: center;
+              & a {
+                font-size: clamp(1.2rem, 2vw, 1.6rem);
+              }
+            }
+          }
+          & p {
+            text-align: center;
+            font-size: clamp(1.2rem, 2vw, 1.6rem);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .section-footer {
+    width: 100%;
+    .grid-two-cols {
+      grid-template-columns: 1fr;
+    }
+    .container {
+      .footer-logo {
+        border-bottom: 1px solid grey;
+        padding-bottom: 5rem;
+        margin-bottom: -1.8rem;
+      }
+      .footer-content {
+        gap: 6rem;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .section-footer {
+    .container {
+      .footer-content {
+        gap: 5rem;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 998px) {
+  .section-footer {
+    .container {
+      .footer-content {
+        flex-direction: column;
+        gap: 3rem;
+        .grid-four-cols {
+          grid-template-columns: repeat(2, 1fr);
+          & .div1 {
+            border-bottom: 1px solid grey;
+            padding-bottom: 5rem;
+            margin-bottom: -1.8rem;
+          }
+          & .div1:nth-child(4),
+          .div1:nth-child(3) {
+            border: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .section-footer {
+    .container {
+      .footer-logo {
+        & a {
+          font-size: clamp(3.5rem, 5vw, 5.5rem);
+        }
+        & .social-icons {
+          & span {
+            font-size: clamp(2.5rem, 4vw, 3rem);
+          }
+        }
+      }
+      .footer-content {
+        justify-content: center;
+        .grid-four-cols {
+          & .div1 {
+            & h3 {
+              font-size: clamp(2rem, 3vw, 2.6rem);
+            }
+            & ul {
+              & li {
+                & a {
+                  font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+                }
+              }
+            }
+            & p {
+              font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 557px) {
+  .section-footer {
+    .container {
+      .footer-logo {
+        & a {
+          font-size: clamp(3.5rem, 5vw, 5.5rem);
+        }
+        & .social-icons {
+          & span {
+            font-size: clamp(2.5rem, 4vw, 3rem);
+          }
+        }
+      }
+      .footer-content {
+        flex-direction: column;
+        width: 100%;
+        .grid-four-cols {
+          grid-template-columns: 1fr;
+          .div1 {
+            & h3 {
+              font-size: clamp(2.5rem, 3vw, 3rem);
+            }
+            & ul {
+              & li {
+                & a {
+                  font-size: clamp(1.2rem, 1.6vw, 1.4rem);
+                }
+              }
+            }
+            & p {
+              font-size: clamp(1.2rem, 1.6vw, 1.4rem);
+            }
+          }
+          .div1:nth-child(3) {
+            border-bottom: 1px solid grey;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .section-footer {
+    .container {
+      .footer-logo {
+        & a {
+          font-size: clamp(3rem, 4vw, 5rem);
+        }
+      }
+      .footer-content {
+        .grid-four-cols {
+          .div1 {
+            & h3 {
+              font-size: clamp(2rem, 3vw, 2.8rem);
+            }
+            & ul {
+              & li {
+                & a {
+                  font-size: clamp(1.2rem, 1.6vw, 1.4rem);
+                }
+              }
+            }
+            & p {
+              font-size: clamp(1.2rem, 1.6vw, 1.4rem);
+            }
+          }
+        }
+      }
+    }
+  }
+}
